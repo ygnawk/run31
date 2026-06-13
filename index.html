@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0f1a16">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Run31">
+    <meta name="description" content="Time-aware running routes from 9 W 31st St.">
+    <title>Run31</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css?v=2">
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">9 W 31st St</p>
+          <h1>Run31</h1>
+        </div>
+        <button class="icon-button" id="installButton" type="button" hidden aria-label="Install app">
+          <span aria-hidden="true">+</span>
+        </button>
+      </header>
+
+      <main>
+        <section class="status-panel" aria-labelledby="recommendationTitle">
+          <div class="status-copy">
+            <p class="eyebrow">Best right now</p>
+            <h2 id="recommendationTitle">Loading route</h2>
+            <p id="recommendationReason" class="status-reason"></p>
+          </div>
+          <div class="route-sketch" aria-hidden="true">
+            <svg viewBox="0 0 260 180" role="img">
+              <defs>
+                <linearGradient id="riverGradient" x1="0" x2="1">
+                  <stop offset="0" stop-color="#a9d6e5"></stop>
+                  <stop offset="1" stop-color="#3a86ff"></stop>
+                </linearGradient>
+              </defs>
+              <rect x="184" y="0" width="76" height="180" rx="0" fill="url(#riverGradient)"></rect>
+              <path d="M31 22 H147 C167 22 176 36 176 54 V140 C176 158 160 166 140 166 H44" class="sketch-path"></path>
+              <path d="M42 44 H142 M42 70 H142 M42 96 H142 M42 122 H142 M42 148 H142" class="sketch-grid"></path>
+              <path d="M62 22 V166 M92 22 V166 M122 22 V166 M152 35 V151" class="sketch-grid"></path>
+              <circle cx="31" cy="22" r="8" class="home-dot"></circle>
+              <circle cx="176" cy="78" r="8" class="river-dot"></circle>
+              <text x="22" y="13">Home</text>
+              <text x="188" y="96">Hudson</text>
+            </svg>
+          </div>
+        </section>
+
+        <section class="controls" aria-label="Route filters">
+          <div>
+            <label for="timeSelect">Time</label>
+            <select id="timeSelect">
+              <option value="auto">Auto</option>
+              <option value="morning">Morning</option>
+              <option value="sunset">Sunset</option>
+            </select>
+          </div>
+          <div>
+            <label for="prioritySelect">Priority</label>
+            <select id="prioritySelect">
+              <option value="balanced">Best overall</option>
+              <option value="traffic">Least traffic</option>
+              <option value="comfort">Street comfort</option>
+              <option value="scenic">Scenic</option>
+            </select>
+          </div>
+        </section>
+
+        <section class="decision-strip" aria-label="Current decision factors">
+          <article>
+            <span id="timeBadge">Auto</span>
+            <p>Time mode</p>
+          </article>
+          <article>
+            <span>5-7 mi</span>
+            <p>Distance</p>
+          </article>
+          <article>
+            <span>West Side</span>
+            <p>Default bias</p>
+          </article>
+        </section>
+
+        <section>
+          <div class="section-heading">
+            <h2>Ranked Routes</h2>
+            <p id="routeCount">0 options</p>
+          </div>
+          <div id="routes" class="routes" aria-live="polite"></div>
+        </section>
+
+        <section class="note-panel">
+          <h2>Use This Safely</h2>
+          <p>
+            Routes are curated and ranked from stable route features: protected waterfront mileage, number of street crossings, lighting, and expected foot traffic. This is not live crime, construction, crowd, or harassment data.
+          </p>
+          <p>
+            Route basis:
+            <a href="https://hudsonriverpark.org/the-park/piers-and-places/" target="_blank" rel="noreferrer">Hudson River Park</a>
+            and
+            <a href="https://www.nyc.gov/html/dot/html/bicyclists/bikemaps.shtml" target="_blank" rel="noreferrer">NYC DOT Bike Map</a>.
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <template id="routeTemplate">
+      <article class="route-card">
+        <div class="route-card-header">
+          <div>
+            <p class="eyebrow route-rank"></p>
+            <h3></h3>
+          </div>
+          <div class="score-pill">
+            <span class="score-value"></span>
+            <span>fit</span>
+          </div>
+        </div>
+        <div class="metrics"></div>
+        <p class="route-summary"></p>
+        <div class="why-list"></div>
+        <details>
+          <summary>Route steps</summary>
+          <ol class="steps"></ol>
+        </details>
+        <div class="watchout"></div>
+        <div class="actions">
+          <a class="primary-action maps-link" target="_blank" rel="noreferrer">Open in Google Maps</a>
+          <button class="secondary-action copy-button" type="button">Copy steps</button>
+        </div>
+      </article>
+    </template>
+
+    <script src="app.js?v=2" defer></script>
+  </body>
+</html>
