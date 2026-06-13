@@ -1,7 +1,7 @@
 {
   "name": "Run31",
   "short_name": "Run31",
-  "description": "Time-aware running routes from 9 W 31st St.",
+  "description": "Loop-first running routes from 9 W 31st St.",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",
