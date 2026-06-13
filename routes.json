@@ -1,0 +1,466 @@
+[
+  {
+    "id": "hudson-pier97-loop",
+    "name": "Hudson Pier 97 Loop",
+    "distanceMiles": 5.88,
+    "target": "6-7 mi",
+    "bestFor": [
+      "morning",
+      "sunset"
+    ],
+    "encodedShapes": [
+      "o{~ulA|lxblC_[b~@}IvWYrAKf@q@~Bg@~AMb@Sp@gN|c@lBpA|BzAb^rUtBtAxBvAkB~FkB`Gb^vUlBnArBtAubAbaDeBtFqBnGubA``DcB`FeCjH_aAx`Dj\\~T_@lAaBpFyAxEwbA|~CX^|A`AlAv@j@N`^vUbAr@zAbA~@l@iBrGmB`H{bAn`Dx]bUiB`GyBfHfBdApC~A|ZdS`EnCmEvAoNxd@wQjk@",
+      "erfvlAz_adlCoCpI_DfKoAzG{\\gJeAY_D{@kBi@gi@yNak@_Pi`@oKiAYuBs@kCw@gAc@cBm@uBw@}BaA{CaBiEaCeF{CwA}@kEyCgTuN}DeCyGkEgnAox@ga@wWkFkDcIoFccAcp@uFsDkTmNaPsKkH}EiG}D}RuMcXkQw@i@sE}CeTeNkFmDsFqD_C}Ao^sU_DqBqH{E}AgAqB}AyBeB_CwBaC_C_CaCu@u@uE_GyEuGkBcC}T}\\{BkD_CeDcJ}MgF{HsB{Ck@w@cDqEkBsC{BeDoCiD}CsDqCwC{CgD_C}BuCmCl@iB",
+      "kl_wlAncpclCm@hBeBwAuBaB}BaBoHeFoH_F}AcAsDcCwH_Fu\\oTcV{OcEoCaC}AsDaC}I_Gc[mSm_@wVw@g@{CsByZkSiJeGiXkQiEsCyAaAaDwB}~@um@qEyCoAy@q@~Bu@~BqAvDeDyBkE~BcDiAeC]sDL{HkCsCaAgDo@kDa@mAOIrBEdACdAEd@i@bDWKu@Scg@}Ck\\_CqE{@yDsCiEyC{AoAkAaAiBuAqSoO",
+      "a~owlAxkgclCcJ}GyCiBsA}@aa@wWJa@H[Pu@d@mBJkA|G{VXiA\\oAJa@x^tUj@\\zAz@pAp@n@Pl]ogAlJiZj_@vVn@qBr@yBxTyr@h@h@nC`BtCdBl@^Vm@bBwFlAaE\\gAbJiY",
+      "e{kwlAxn`clCcJhY]fAmA`EnJxFtShNjCdBjBjAzIrFbTbNdBfAxA~@d@Xz^xUpCjBlBtAj^tUxBzApBvA|^|UhBjAvBxAz^rV|BzAbBhAvEzChXjQpBpArBtAb_@lVnBrAlBnAdMdIbQ~KvBxAjBnAz^lVzBxAlBnAn^|UbC~A~AbAb_@fV`C|AbBfA~^fV~BzAzB|AlAx@zKrHvNrJlBtA~B|AlM~EbO`JlAx@fErCbAwC|Tur@JWjB}Fhi@ebBvBwGbEnCpWvPrCjBxCrB~CrBtMrIvFrDxGnErBtAfC`BvRlM|GrEXP|BxAhCdBj^zUzCtBxAz@j]dUdDvBdBhA~M|IrCjBpExCxClBtBvA`C|AbPjKlCjBhHvErBtArBrArUnO`H`FhElCnD~BlLnH|QxLbC~AfBjA~A_FVy@nU_t@jAoDd@Cv@@n@@l@Dh@Lj@Tl@\\h@\\h@b@h@f@b@h@p@`A^@j@Fj@Ln@Rh@XvE~C\\^Vf@bEuMpM_b@~@}CrOqI`AyCfAgD`BgFhBsFrH~EnErC~HdF\\L~A\\XLDMVu@l@uB~BpAtBnAbQhLpD`C|DfCzDyGnKm\\",
+      "odfvlAtjmclCtv@ebCp@yBTw@l@mBjBcGhe@ozAbGkR~Saq@lByGbB{FvcAk`DlBcGhB{Fc^sU}B{AmBqAfN}c@Rq@Lc@f@_Bp@_CJg@XsA|IwW~Zc~@"
+    ],
+    "bounds": {
+      "minLat": 40.74666,
+      "minLon": -74.008073,
+      "maxLat": 40.772923,
+      "maxLon": -73.986782
+    },
+    "waypoints": [
+      {
+        "name": "Tower 31",
+        "lat": 40.7471124,
+        "lon": -73.986659
+      },
+      {
+        "name": "Hudson River Greenway at W 30th St",
+        "lat": 40.75069,
+        "lon": -74.00772
+      },
+      {
+        "name": "Pier 84",
+        "lat": 40.76362,
+        "lon": -73.99891
+      },
+      {
+        "name": "Pier 97",
+        "lat": 40.77265,
+        "lon": -73.99568
+      },
+      {
+        "name": "W 57th St and 10th Ave",
+        "lat": 40.77,
+        "lon": -73.9909
+      },
+      {
+        "name": "W 31st St and 9th Ave",
+        "lat": 40.75076,
+        "lon": -73.99744
+      },
+      {
+        "name": "Tower 31",
+        "lat": 40.7471124,
+        "lon": -73.986659
+      }
+    ],
+    "source": [
+      "OSM/Valhalla pedestrian route",
+      "Hudson River Park destinations",
+      "NYC DOT greenway context"
+    ],
+    "tags": [
+      "Verified geometry",
+      "Waterfront",
+      "Longer"
+    ],
+    "watchout": "Longer route with Midtown return streets after Pier 97.",
+    "cues": [
+      "Walk northwest on the walkway.",
+      "Turn left onto the crosswalk.",
+      "Turn right onto the crosswalk.",
+      "Turn left onto the walkway.",
+      "Turn right onto the walkway.",
+      "Turn left onto the walkway.",
+      "Turn right onto the crosswalk.",
+      "Turn left onto the walkway."
+    ]
+  },
+  {
+    "id": "chelsea-little-island-loop",
+    "name": "Chelsea Pier 45 Loop",
+    "distanceMiles": 5.4,
+    "target": "5-6 mi",
+    "bestFor": [
+      "sunset"
+    ],
+    "encodedShapes": [
+      "o{~ulA|lxblC_[b~@}IvWYrAKf@q@~Bg@~AMb@Sp@gN|c@lBpA|BzAb^rUtBtAxBvAkB~FkB`Gb^vUlBnArBtAubAbaDeBtFqBnGubA``DcB`FeCjH_aAx`Dj\\~T_@lAaBpFyAxEwbA|~CX^|A`AlAv@j@N`^vUbAr@zAbA~@l@iBrGmB`H{bAn`Dx]bUiB`GyBfHfBdApC~A|ZdS`EnCmEvAoNxd@wQjk@",
+      "erfvlAz_adlCoCpI_DfKoAzGlOfEfEhAbCn@dCl@jCb@tBTlCPhBFlB@p@@bDGlCSxBUL~BLfCNxBN~B@PJjACz@Ap@N~DxC^lD~@bA^j@XhAv@zDpCtBtArBpAbBx@v@Nt@Br@O~@g@x@o@hDiE`BoBrAcA|As@zAYrBUb@?bBBRBdDZ`@FdBXfA\\jA|@|AFpBRzGfBz@Tb@Dx@Hdg@xE|N~AjDd@jANvf@jF}Bve@",
+      "{q~ulAdmedlC|Bwe@dIt@`BNlAJ|Dd@bAP~f@zEtH|@jKfA`@JdR`Cd@FrB{a@b@}Aj@yK@{@fAVdMjCd_@zErKt@Lw@b@Wp[lDvU|BbK`A^JXXT\\b@p@j@b@\\Ll`@dEn@NpBp@cAjDaSjn@pKdHjBjAb@Rb@L\\JYhBKn@[nBSlAX~Ae@`CHTHXAXAZAh@CpAs@Ei@De@Fe@TMJOLYZa@|@oAdEZR",
+      "kavulAbpgdlC[SnAeE`@}@X[NMLKd@Ud@Gh@Er@DBqAx@N|@XTNp@t@Td@LVX`AP`AJfADr@RCVOTYf@}@zAiCVi@Ji@?o@Eg@IYQS_@Us@[o@M]K[WQc@Ge@Bg@L_@TQZIh@?n@ATCRINOT]Nc@FWZ_BHWLKRMWo@_@_BO{AEyCOaBKO",
+      "yguulAl`fdlCJNN`BDxCNzA^~AVn@SLMJIVj@Tj@Xp@\\p@Tn@L~@H|@At@I^UXSR_@p@sBvCsJlNuc@vBwG|m@dI~CdDx@p@n@h@~AdAr@VxIfFvKfDrYjK|Bf@KhHYjLrDPw@f]oAEi@pX|Oj@F_E??",
+      "{zoulAxohdlCG~D}Ok@h@qXnADv@g]`BH^yS|DbAlCdB|Z`A|N`@~DPrCJlGVbGRn^pA`DDffA~DhABdMd@pAB~d@bB~Lb@|Tv@pXvA`Kh@~H`@|BJIvCu@pa@",
+      "sveulA`phdlCt@qa@HwCdAkFp@cI@[DmABcA@_@@]DaCTwLaOg@eUaAg@eH}JurAGy@U{C_@qEqBGJk@sJilAGUKMe@}E]iD[D_@AyKiB",
+      "cehulAbq_dlC{TsDIeA_CMeCKQNW@ma@yGIEKKEICSiC}`@c@EiAImAIUAiBM{M{@{BS_BMy^mD?sE@}GaCYwBUw\\_DeBEiBGk_@sDiBG_BEaYgCiFe@eCO}CW_YoCmCOsCOoh@{E[EyCc@oCa@eAOgUqBqOeK_CyAcBgAhLw^",
+      "wbtulA`lzclChKg\\|h@ubBo_@sViBoAiCgB_\\wTYOyA_AaAo@e@Wu\\gT{BsAgBgAmTaOeBoA}CuBsBqA}AcAnBsG`BkFs\\oUuBsAoBoAu[_TwCmBwA_Ak^_VuBuAyBwAc_@sVi@_@_DuB",
+      "eq{ulAj_oclCsBwAs@c@o_@_VaCwAqBmAs]mVg@]eAs@oA{@c@Y|aAi_Dg]wVuCgB}AaAa^wUsBsAiCcBbBsFbBoFs]qUoBqAqBsAk^}UtbAcaDsBuAmBoAc^wUjBaGjB_GyBwAuBuAc^sU}B{AmBqAfN}c@Rq@Lc@f@_Bp@_CJg@XsA|IwW~Zc~@"
+    ],
+    "bounds": {
+      "minLat": 40.733959,
+      "minLon": -74.011501,
+      "maxLat": 40.751295,
+      "maxLon": -73.986782
+    },
+    "waypoints": [
+      {
+        "name": "Tower 31",
+        "lat": 40.7471124,
+        "lon": -73.986659
+      },
+      {
+        "name": "Hudson River Greenway at W 30th St",
+        "lat": 40.75069,
+        "lon": -74.00772
+      },
+      {
+        "name": "Chelsea Piers",
+        "lat": 40.74678,
+        "lon": -74.00983
+      },
+      {
+        "name": "Pier 57",
+        "lat": 40.74244,
+        "lon": -74.01086
+      },
+      {
+        "name": "Little Island",
+        "lat": 40.74205,
+        "lon": -74.01016
+      },
+      {
+        "name": "Gansevoort Peninsula",
+        "lat": 40.73932,
+        "lon": -74.0114
+      },
+      {
+        "name": "Pier 45",
+        "lat": 40.73394,
+        "lon": -74.01142
+      },
+      {
+        "name": "W 10th St and Hudson St",
+        "lat": 40.73533,
+        "lon": -74.00682
+      },
+      {
+        "name": "W 14th St and 9th Ave",
+        "lat": 40.74165,
+        "lon": -74.00402
+      },
+      {
+        "name": "W 23rd St and 8th Ave",
+        "lat": 40.74525,
+        "lon": -73.99832
+      },
+      {
+        "name": "Tower 31",
+        "lat": 40.7471124,
+        "lon": -73.986659
+      }
+    ],
+    "source": [
+      "OSM/Valhalla pedestrian route",
+      "Hudson River Park destinations"
+    ],
+    "tags": [
+      "Verified geometry",
+      "Scenic",
+      "Crowd risk"
+    ],
+    "watchout": "Pier 57 and Little Island can be crowded at sunset.",
+    "cues": [
+      "Walk northwest on the walkway.",
+      "Turn left onto the crosswalk.",
+      "Turn right onto the crosswalk.",
+      "Turn left onto the walkway.",
+      "Turn right onto the walkway.",
+      "Turn left onto the walkway.",
+      "Turn right onto the crosswalk.",
+      "Turn left onto the walkway."
+    ]
+  },
+  {
+    "id": "gansevoort-greenway-loop",
+    "name": "Pier 40 Village Loop",
+    "distanceMiles": 6.92,
+    "target": "6-7 mi",
+    "bestFor": [
+      "morning",
+      "sunset"
+    ],
+    "encodedShapes": [
+      "o{~ulA|lxblC_[b~@}IvWYrAKf@q@~Bg@~AMb@Sp@gN|c@lBpA|BzAb^rUtBtAxBvAkB~FkB`Gb^vUlBnArBtAubAbaDeBtFqBnGubA``DcB`FeCjH_aAx`Dj\\~T_@lAaBpFyAxEwbA|~CX^|A`AlAv@j@N`^vUbAr@zAbA~@l@iBrGmB`H{bAn`Dx]bUiB`GyBfHfBdApC~A|ZdS`EnCmEvAoNxd@wQjk@",
+      "erfvlAz_adlCoCpI_DfKoAzGlOfEfEhAbCn@dCl@jCb@tBTlCPhBFlB@p@@bDGlCSxBUL~BLfCNxBN~B@PJjACz@Ap@N~DxC^lD~@bA^j@XhAv@zDpCtBtArBpAbBx@v@Nt@Br@O~@g@x@o@hDiE`BoBrAcA|As@zAYrBUb@?bBBRBdDZ`@FdBXfA\\jA|@|AFpBRzGfBz@Tb@Dx@Hdg@xE|N~AjDd@jANvf@jF}Bve@",
+      "{q~ulAdmedlC|Bwe@dIt@`BNlAJ|Dd@bAP~f@zEtH|@jKfA`@JdR`Cd@FrB{a@b@}Aj@yK@{@fAVdMjCd_@zErKt@Lw@b@Wp[lDvU|BbK`A^JXXT\\b@p@j@b@\\Ll`@dEn@NpBp@cAjDaSjn@pKdHjBjAb@Rb@L\\JYhBKn@[nBSlAX~Ae@`CHTHXAXAZAh@CpAs@Ei@De@Fe@TMJOLYZa@|@oAdEZR",
+      "kavulAbpgdlC[SnAeE`@}@X[NMLKd@Ud@Gh@Er@DBqAx@N|@XTNp@t@Td@LVX`AP`AJfADr@RCVOTYf@}@zAiCVi@Ji@?o@Eg@IYQS_@Us@[o@M]K[WQc@Ge@Bg@L_@TQZIh@?n@ATCRINOT]Nc@FWZ_Bj@Tj@Xp@\\p@Tn@L~@H|@At@I^UXSR_@p@sBvCsJlNuc@vBwG|m@dI~CdDx@p@n@h@~AdAr@VxIfFvKfDrYjK|Bf@KhHYjLrDPw@f]oAEi@pX|Oj@F_E??",
+      "{zoulAxohdlCG~D}Ok@h@qXnADv@g]`BH^yS|DbAlCdB|Z`A|N`@~DPrCJlGVbGRn^pA`DDffA~DhABdMd@pAB~d@bB~Lb@|Tv@pXvA`Kh@~H`@|BJIvCu@pa@",
+      "sveulA`phdlCt@qa@HwCdOx@x@FlFd@z@eDtBuBv@QvA[hANv@JdChCnA~DB\\|@BpL^fABdRh@fKl@`Mt@rX~A|AJhVh@tCJzGT~GThHTtL^bHTrBLvCNt@D~`@|BbHdAl[xA`BHfEP~Np@xDPC~@SfH]pHeAhO[|FuHhtB_sA{JdJkeCf@cNdTzAhDc@fYbB",
+      "}l|tlAfohdlCgYcBiDb@eT{Ag@bNeJjeC~rAzJtHitBZ}FdAiO\\qHRgHB_AyDQ_Oq@gEQaBIm[yAcHeA_a@}Bu@EwCOT_MsDWcFWsLi@gH[kFWi@CFcC@{@B_ADaABcCuJa@H_CHeCNoD}f@}BuMq@yAIFuDGaB{@_Jk@yFoFkj@}BmUOmDSkEuGuu@c@{@[cAoBoD{BwDUw@q@KwAa@mAY]EaWcDeKgBkAY{Cs@EJCLOBWAqb@{GCYmBWgBUSBWDWAia@sGQCOOIQ}AUyB]OL[D_@AyKiB",
+      "cehulAbq_dlC{TsDIeA_CMeCKQNW@ma@yGIEKKEICSiC}`@c@EiAImAIUAiBM{M{@{BS_BMy^mD?sE@}GaCYwBUw\\_DeBEiBGk_@sDiBG_BEaYgCiFe@eCO}CW_YoCmCOsCOoh@{E[EyCc@oCa@eAOgUqBqOeK_CyAcBgAhLw^",
+      "wbtulA`lzclChKg\\|h@ubBo_@sViBoAiCgB_\\wTYOyA_AaAo@e@Wu\\gT{BsAgBgAmTaOeBoA}CuBsBqA}AcAnBsG`BkFs\\oUuBsAoBoAu[_TwCmBwA_Ak^_VuBuAyBwAc_@sVi@_@_DuB",
+      "eq{ulAj_oclCsBwAs@c@o_@_VaCwAqBmAs]mVg@]eAs@oA{@c@Y|aAi_Dg]wVuCgB}AaAa^wUsBsAiCcBbBsFbBoFs]qUoBqAqBsAk^}UtbAcaDsBuAmBoAc^wUjBaGjB_GyBwAuBuAc^sU}B{AmBqAfN}c@Rq@Lc@f@_Bp@_CJg@XsA|IwW~Zc~@"
+    ],
+    "bounds": {
+      "minLat": 40.728778,
+      "minLon": -74.013899,
+      "maxLat": 40.751295,
+      "maxLon": -73.986782
+    },
+    "waypoints": [
+      {
+        "name": "Tower 31",
+        "lat": 40.7471124,
+        "lon": -73.986659
+      },
+      {
+        "name": "Hudson River Greenway at W 30th St",
+        "lat": 40.75069,
+        "lon": -74.00772
+      },
+      {
+        "name": "Chelsea Piers",
+        "lat": 40.74678,
+        "lon": -74.00983
+      },
+      {
+        "name": "Pier 57",
+        "lat": 40.74244,
+        "lon": -74.01086
+      },
+      {
+        "name": "Gansevoort Peninsula",
+        "lat": 40.73932,
+        "lon": -74.0114
+      },
+      {
+        "name": "Pier 45",
+        "lat": 40.73394,
+        "lon": -74.01142
+      },
+      {
+        "name": "Pier 40",
+        "lat": 40.72932,
+        "lon": -74.01137
+      },
+      {
+        "name": "W 10th St and Hudson St",
+        "lat": 40.73533,
+        "lon": -74.00682
+      },
+      {
+        "name": "W 14th St and 9th Ave",
+        "lat": 40.74165,
+        "lon": -74.00402
+      },
+      {
+        "name": "W 23rd St and 8th Ave",
+        "lat": 40.74525,
+        "lon": -73.99832
+      },
+      {
+        "name": "Tower 31",
+        "lat": 40.7471124,
+        "lon": -73.986659
+      }
+    ],
+    "source": [
+      "OSM/Valhalla pedestrian route",
+      "Hudson River Park destinations"
+    ],
+    "tags": [
+      "Verified geometry",
+      "Waterfront",
+      "Longer"
+    ],
+    "watchout": "Use this when you can tolerate more West Village/Chelsea crowding.",
+    "cues": [
+      "Walk northwest on the walkway.",
+      "Turn left onto the crosswalk.",
+      "Turn right onto the crosswalk.",
+      "Turn left onto the walkway.",
+      "Turn right onto the walkway.",
+      "Turn left onto the walkway.",
+      "Turn right onto the crosswalk.",
+      "Turn left onto the walkway."
+    ]
+  },
+  {
+    "id": "chelsea-waterside-loop",
+    "name": "Chelsea Waterside North Loop",
+    "distanceMiles": 5.11,
+    "target": "5 mi",
+    "bestFor": [
+      "morning"
+    ],
+    "encodedShapes": [
+      "o{~ulA|lxblC_[b~@}IvWYrAKf@q@~Bg@~AMb@Sp@gN|c@lBpA|BzAb^rUtBtAxBvAkB~FkB`Gb^vUlBnArBtAp^`VzBxApBrA|]xU|B|AnBtA~]bUdBlAbCdBd^~UXRjBlAdBbAv]vUZTtBtAlBpAh_@pU_c@ntAeAjDw\\xdAwBjGqB`GebAl`Dr@b@rBvA",
+      "eq{ulAj_oclC~CtBh@^b_@rVkB`GqBpGqbAr_DfBnA~B`Bh^bV~AfA`C`BiCrIoAbE|NdJxKnIibAx_DZTzAbA~@j@~@l@n[xSiBzFkB`Gyj@zfB",
+      "gc}ulAlhadlCqCzIhCVyAdFlk@dGsCrIxJnAO~BCv@Cf@Cb@C\\G`AG~@IfAEn@dWpCAz@k@xKc@|AsBza@e@GeRaCa@KkKgAuH}@_g@{EuB`a@",
+      "{y}ulAxledlCtBaa@cAQ}De@mAKaBOeIu@wf@kFkAOkDe@}N_Beg@yEy@Ic@E{@U{GgBqBS}AGkA}@gA]eBYa@GeD[SCcBCc@?sBT{AX}Ar@sAbAaBnBiDhEy@n@_Af@s@Nu@Cw@OcBy@sBqAuBuA{DqCiAw@k@YcA_@mD_AyC_@O_E@q@B{@KkAAQO_C}BP}CNoID_A?eCEw@EqCM{C]_Dg@gBYwJ_C{k@ePu@USqBCo@Bw@HmFkBi@gi@yNak@_Pi`@oKiAYuBs@kCw@gAc@cBm@uBw@}BaA{CaBiEaCeF{CwA}@kEyCgTuN}DeCyGkEgnAox@_\\}S",
+      "karvlA~|{clCgDyBkFkDcIoFccAcp@uFsDkTmNaPsKkH}EiG}D}RuMcXkQw@i@sE}CeTeNkFmDsFqD_C}Ao^sU_DqBqH{E}AgAqB}AyBeB_CwBaC_C_CaCu@u@uE_GyEuGkBcC}T}\\{BkD_CeDcJ}MgF{HsB{Ck@w@cDqEkBsC{BeDoCiD}CsDqCwC{CgD_C}BuCmCl@iB",
+      "kl_wlAncpclCp@uBn@mBnPgg@xLg_@lNcd@^iAhByFzAyElo@}rBjFoPzJmZpBpA~TfO",
+      "cvzvlAvogclChHzErB}GjCdBlBnAhOzJbN~IlBnAbC~Ax^fV|E`DbEnCpWvPrCjBxCrB~CrBtMrIvFrDxGnErBtAfC`BvRlM|GrEXP|BxAhCdBj^zUzCtBxAz@j]dUdDvBdBhA~M|IrCjBpExCxClBtBvA`C|AbPjKlCjBhHvErBtArBrArUnO`H`FhElCnD~BlLnH|QxLbC~AfBjA~A_FVy@nU_t@jAoDd@Cv@@n@@l@Dh@Lj@Tl@\\h@\\h@b@h@f@b@h@p@`A^@j@Fj@Ln@Rh@XvE~C\\^Vf@bEuMpM_b@~@}CrOqI`AyCfAgD`BgFhBsFrH~EnErC~HdF\\L~A\\XLDMVu@l@uB~BpAtBnAbQhLpD`C|DfCzDyGnKm\\",
+      "odfvlAtjmclCtv@ebCp@yBTw@l@mBjBcGhe@ozAbGkR~Saq@lByGbB{FvcAk`DlBcGhB{Fc^sU}B{AmBqAfN}c@Rq@Lc@f@_Bp@_CJg@XsA|IwW~Zc~@"
+    ],
+    "bounds": {
+      "minLat": 40.743055,
+      "minLon": -74.00982,
+      "maxLat": 40.763629,
+      "maxLon": -73.986782
+    },
+    "waypoints": [
+      {
+        "name": "Tower 31",
+        "lat": 40.7471124,
+        "lon": -73.986659
+      },
+      {
+        "name": "W 23rd St and 8th Ave",
+        "lat": 40.74525,
+        "lon": -73.99832
+      },
+      {
+        "name": "Chelsea Waterside Park",
+        "lat": 40.74622,
+        "lon": -74.00758
+      },
+      {
+        "name": "Hudson River Greenway at W 23rd St",
+        "lat": 40.7461,
+        "lon": -74.00988
+      },
+      {
+        "name": "Hudson River Greenway at W 36th St",
+        "lat": 40.75677,
+        "lon": -74.00495
+      },
+      {
+        "name": "Pier 84",
+        "lat": 40.76362,
+        "lon": -73.99891
+      },
+      {
+        "name": "W 45th St and 10th Ave",
+        "lat": 40.76125,
+        "lon": -73.99462
+      },
+      {
+        "name": "W 31st St and 9th Ave",
+        "lat": 40.75076,
+        "lon": -73.99744
+      },
+      {
+        "name": "Tower 31",
+        "lat": 40.7471124,
+        "lon": -73.986659
+      }
+    ],
+    "source": [
+      "OSM/Valhalla pedestrian route",
+      "Hudson River Park destinations",
+      "NYC DOT greenway context"
+    ],
+    "tags": [
+      "Verified geometry",
+      "Shorter",
+      "Recovery"
+    ],
+    "watchout": "Shorter than the main 10K options; better as a recovery loop.",
+    "cues": [
+      "Walk northwest on the walkway.",
+      "Turn left onto the crosswalk.",
+      "Turn right onto the crosswalk.",
+      "Turn left onto the walkway.",
+      "Turn right onto the walkway.",
+      "Turn left onto the walkway.",
+      "Walk southwest on the walkway.",
+      "Turn right onto the crosswalk."
+    ]
+  },
+  {
+    "id": "central-park-lower-loop",
+    "name": "Central Park Lower Loop",
+    "distanceMiles": 5.22,
+    "target": "6-7 mi",
+    "bestFor": [
+      "morning"
+    ],
+    "encodedShapes": [
+      "o{~ulA|lxblCzDgLlLea@y^qUqBgAwBiAe^eV}B}AuBuAq_@kVs@c@mCsB{B{A_@Ye_@}VCo@bBqEeBiAuBuAe^uUcC_BsBsAg]yTmCeBqCgBa]yTaC}AoCiB{]kUmBoAgCaBwA_Ac[mS{BwA_C}A_^mUeBkAoCkBaOcKqNuJkDcC_EkC{_@iV_CwAmBoAgRaMkK_HoBoAeC_Bm^sUwBuAkBmAs^wV_C_BoBqAw^yVsBwAmBmA__@{UqBqAuBsAuBuAa[aSwBuAgCaB}^yUmBsA{BwAi^gViCaBeBgA}^iVyBuAoBmAg_@_WiAk@cCcBk_@kVmBmAiBkA}CqBcOsJmJeGoBsAsBuAaImFqT_OcBiAuCmBa_@kV{DiCqEuCiApD]lA__@aVuO`f@yBwA_Ak@uBsAgFcDLa@mR}L",
+      "_cawlAxd_blCkBmAe@Wm@UqBu@gEaBUOQUY_@i@s@o@i@gPuJ{E{Ce@}G?eA@u@@_B?_A@gAo@oCbCoInCgJ\\oAePiKiIqFaBiAwBwAg_@{V{EcD}^sVyEaDe_@{VaBgAgBkAa_@yV{BeByB}Ai^uUqBuAeCaBgWePmG}D_EgCq_@uVqEyCo_@uVaFgD`BcFnA_Ey^gVvD{L",
+      "cxmwlAbesalCwDzLgBnD{BtEl\\nTcCzEuAhB_BdAcBf@gDf@gCjC[t@Sr@Ov@K|@KpGQpCi@xC}DxNoGtUwBlCoBdC{AbCs@dCSnAGnAA|AAjBB|AA|AIpA_@jBc@nA}@|BUp@Kl@Kp@?n@Fl@XpAr@zBbBtEoBBkAT_A\\s@b@cAv@sDjE_ElEiFbDeCvAUHYJYDWAi@I_@MwCiAs@fHwArKy@jGk@hCU`AC\\o@zH`@|CDdI?nK]bC}CbIkBhEiB`FqB~Fk@nCWlCYjEEjCKpDKfEa@fEq@nDgBjGu@tCaAtI_@tDQjEEpCErFAjF?rGBxGHpLPfKRhL\\`Lb@`J`BzSFtAAdAEdA_@pCUdB]hCS~Ak@hE_B`HyAfFsA`DkAbBlKbI@dC\\nB`@zALtB}Lvg@jCbBdBhAnQlL|H`Fd@\\x@h@nBxAdAp@v@h@~AiClCW|BNdCl@h@Z",
+      "g{owlAbnhblCi@[eCm@}BOmCV_BhC]~@mApEb_@hVxBzAfBlA~VnPdG|DpBtAlBpAbLlHtQxLxBxAnBpAvPjLtLvItBnArBlAiAjDSp@~^tVb@XtAr@fAh@h@^pFpDtJrGdLtHpCjBjCfBeCdIpB|BxBhCzAfBXrAhBw@|Ak@xAk@pKmCV|@b@p@j@b@r@Lr@Cn@YXYNO\\y@LaA?Y",
+      "g~gwlAh{nblC@i@OcA]w@g@k@bEgM`BgFv@cCHUjBaGZTx@r@dAz@RRfBsF|r@oxBTs@bAaD`BeFb@wAzbAs_DfBwFpBoGn|@eqCjBlA",
+      "_cawlAxd_blClR|LM`@fFbDtBrA~@j@xBvAtOaf@~^`Vx@h@rChB~DhC|^zVpCfB`BfAf_@zUpBlApAv@d@Vd_@~VXNdAp@fAn@n@`@j_@`U`@VpBnAz@h@j_@tWfBfAbCzAn^nVfBiFdBfAhC`Bh^fVzBvAlBrA|^xUfC`BvBtA`[`StBtAtBrApBpA~^zUlBlArBvAv^xVnBpA~B~Ar^vVjBlAvBtAl^rUdC~AnBnAjK~GfR`MlBnA~BvAz_@hV~DjCjDbCpNtJ`ObKnCjBdBjA~]lU~B|AzBvAb[lSvA~@fC`BlBnAz]jUnChB`C|A`]xTpCfBlCdBf]xTrBrAbC~Ad^tUtBtAdBhAt_@vVvCrBlEnCj_@pVtBtA|BzAnLxHzP~KpBpAnBpAt^bVkBtFmLda@{DfL"
+    ],
+    "bounds": {
+      "minLat": 40.746589,
+      "minLon": -73.986782,
+      "maxLat": 40.773064,
+      "maxLon": -73.967714
+    },
+    "waypoints": [
+      {
+        "name": "Tower 31",
+        "lat": 40.7471124,
+        "lon": -73.986659
+      },
+      {
+        "name": "Grand Army Plaza",
+        "lat": 40.76447,
+        "lon": -73.97383
+      },
+      {
+        "name": "East 72nd Street Park Drive",
+        "lat": 40.77094,
+        "lon": -73.96773
+      },
+      {
+        "name": "West 67th Street Park Drive",
+        "lat": 40.77204,
+        "lon": -73.97862
+      },
+      {
+        "name": "Columbus Circle",
+        "lat": 40.76805,
+        "lon": -73.98189
+      },
+      {
+        "name": "Grand Army Plaza",
+        "lat": 40.76447,
+        "lon": -73.97383
+      },
+      {
+        "name": "Tower 31",
+        "lat": 40.7471124,
+        "lon": -73.986659
+      }
+    ],
+    "source": [
+      "OSM/Valhalla pedestrian route",
+      "Central Park Conservancy running guide"
+    ],
+    "tags": [
+      "Verified geometry",
+      "Park",
+      "More crossings"
+    ],
+    "watchout": "Midtown approach has more crossings than the Hudson routes.",
+    "cues": [
+      "Walk southeast on the walkway.",
+      "Turn left onto the walkway.",
+      "Turn right onto the walkway.",
+      "Turn left onto 5th Avenue.",
+      "Turn left onto the walkway.",
+      "Turn right onto the walkway.",
+      "Turn left onto the walkway.",
+      "Turn right onto the crosswalk."
+    ]
+  }
+]

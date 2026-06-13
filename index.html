@@ -7,12 +7,18 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="Run31">
-    <meta name="description" content="Loop-first running routes from 9 W 31st St.">
+    <meta name="description" content="Verified loop routes from 9 W 31st St.">
     <title>Run31</title>
     <link rel="manifest" href="manifest.json">
     <link rel="apple-touch-icon" href="icons/icon-192.png">
     <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="styles.css?v=3">
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIINfQXVBDjOUJANOHcT2cNXEPLs0tC+XkM="
+      crossorigin=""
+    >
+    <link rel="stylesheet" href="styles.css?v=4">
   </head>
   <body>
     <div class="app-shell">
@@ -25,17 +31,13 @@
       </header>
 
       <main>
-        <section class="hero" aria-labelledby="heroTitle">
-          <div class="hero-copy">
-            <p class="eyebrow">Best loop now</p>
-            <h2 id="heroTitle">Loading</h2>
-            <p id="heroReason"></p>
-            <div class="hero-actions">
-              <button class="primary-button" id="heroDetailsButton" type="button">View loop</button>
-              <a class="ghost-button" id="heroMapsLink" target="_blank" rel="noreferrer">Maps</a>
-            </div>
+        <section class="map-section" aria-label="Selected loop map">
+          <div id="routeMap" class="route-map"></div>
+          <div class="map-summary">
+            <p class="eyebrow">Verified loop</p>
+            <h2 id="selectedTitle">Loading routes</h2>
+            <p id="selectedMeta">Generating map from routed geometry.</p>
           </div>
-          <div class="hero-map" id="heroMap" aria-hidden="true"></div>
         </section>
 
         <section class="controls" aria-label="Route filters">
@@ -48,28 +50,28 @@
             </select>
           </div>
           <div>
-            <label for="prioritySelect">Priority</label>
-            <select id="prioritySelect">
-              <option value="balanced">Best overall</option>
-              <option value="traffic">Least traffic</option>
-              <option value="comfort">Street comfort</option>
-              <option value="scenic">Scenic</option>
+            <label for="sortSelect">Sort</label>
+            <select id="sortSelect">
+              <option value="recommended">Recommended</option>
+              <option value="shortest">Shortest</option>
+              <option value="waterfront">Waterfront</option>
+              <option value="park">Park</option>
             </select>
           </div>
         </section>
 
-        <section class="stats-strip" aria-label="Current route rules">
-          <article>
-            <strong id="timeBadge">Auto</strong>
-            <span>Time mode</span>
-          </article>
-          <article>
-            <strong>Loop</strong>
-            <span>Home return</span>
-          </article>
+        <section class="stats-strip" aria-label="Route data status">
           <article>
             <strong id="routeCount">0</strong>
-            <span>Routes</span>
+            <span>Verified loops</span>
+          </article>
+          <article>
+            <strong>5.1-6.9</strong>
+            <span>Miles</span>
+          </article>
+          <article>
+            <strong>OSM</strong>
+            <span>Routed data</span>
           </article>
         </section>
 
@@ -77,72 +79,86 @@
           <div class="section-heading">
             <div>
               <p class="eyebrow">Route gallery</p>
-              <h2 id="galleryTitle">Pick a Loop</h2>
+              <h2 id="galleryTitle">Pick a Real Loop</h2>
             </div>
-            <button class="text-button" id="resetButton" type="button">Top pick</button>
+            <p id="dataStamp">Updated Jun 13</p>
           </div>
-          <div class="route-grid" id="routeGrid" aria-live="polite"></div>
+          <div id="routeGrid" class="route-grid" aria-live="polite"></div>
         </section>
 
-        <section class="detail-panel" id="routeDetail" aria-labelledby="detailTitle">
-          <div class="detail-map" id="detailMap" aria-hidden="true"></div>
+        <section class="detail-panel" aria-labelledby="detailTitle">
           <div class="detail-body">
-            <p class="eyebrow" id="detailRank">Loop detail</p>
+            <p class="eyebrow" id="detailStatus">Routed loop</p>
             <h2 id="detailTitle"></h2>
             <p id="detailSummary"></p>
             <div class="metrics" id="detailMetrics"></div>
+
             <div class="proof-grid">
               <div>
-                <h3>Why This Works</h3>
-                <ul id="detailWhy"></ul>
+                <h3>Waypoint Checks</h3>
+                <ol id="detailWaypoints"></ol>
               </div>
               <div>
-                <h3>Watchouts</h3>
+                <h3>Accuracy Notes</h3>
                 <p id="detailWatchout"></p>
               </div>
             </div>
+
             <div class="source-row" id="detailSources"></div>
+
             <details>
-              <summary>Turn notes</summary>
-              <ol id="detailSteps"></ol>
+              <summary>Routing cues from Valhalla</summary>
+              <ol id="detailCues"></ol>
             </details>
+
             <div class="actions">
               <a class="primary-button" id="detailMapsLink" target="_blank" rel="noreferrer">Open in Google Maps</a>
-              <button class="secondary-button" id="copyButton" type="button">Copy loop</button>
+              <button class="secondary-button" id="copyButton" type="button">Copy route</button>
             </div>
           </div>
         </section>
 
         <section class="note-panel">
-          <h2>Route Basis</h2>
+          <h2>Accuracy Bar</h2>
           <p>
-            Routes are curated from stable route features: greenway access, park loops, crossings, lighting, and likely crowd friction. They are not live safety, construction, crime, or harassment data.
+            V3 only shows loops with pedestrian route geometry generated from Valhalla over OpenStreetMap. Distances are the route engine's mileage, not hand-written estimates.
           </p>
           <p>
-            Sources:
+            It still cannot verify live closures, crowding, lighting failures, police activity, or construction. Check the map before you run.
+          </p>
+          <p>
+            Context sources:
+            <a href="https://valhalla.github.io/valhalla/" target="_blank" rel="noreferrer">Valhalla</a>,
+            <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap</a>,
             <a href="https://hudsonriverpark.org/the-park/piers-and-places/" target="_blank" rel="noreferrer">Hudson River Park</a>,
-            <a href="https://www.nyc.gov/html/dot/html/bicyclists/bikemaps.shtml" target="_blank" rel="noreferrer">NYC DOT Bike Map</a>,
+            <a href="https://www.nyc.gov/html/dot/html/bicyclists/bikemaps.shtml" target="_blank" rel="noreferrer">NYC DOT</a>,
             <a href="https://www.centralparknyc.org/activities/guides/running" target="_blank" rel="noreferrer">Central Park Conservancy</a>.
           </p>
         </section>
       </main>
     </div>
 
-    <template id="routeTileTemplate">
-      <button class="route-tile" type="button">
-        <span class="tile-map"></span>
-        <span class="tile-body">
-          <span class="tile-topline">
-            <span class="tile-distance"></span>
-            <span class="tile-score"></span>
+    <template id="routeCardTemplate">
+      <button class="route-card" type="button">
+        <span class="route-thumb"></span>
+        <span class="route-copy">
+          <span class="route-topline">
+            <span class="distance-pill"></span>
+            <span class="status-pill">Verified</span>
           </span>
-          <strong class="tile-name"></strong>
-          <span class="tile-summary"></span>
-          <span class="tile-tags"></span>
+          <strong class="route-name"></strong>
+          <span class="route-subtitle"></span>
+          <span class="route-tags"></span>
         </span>
       </button>
     </template>
 
-    <script src="app.js?v=3" defer></script>
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+      defer
+    ></script>
+    <script src="app.js?v=4" defer></script>
   </body>
 </html>
